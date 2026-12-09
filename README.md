@@ -32,9 +32,6 @@
 
 [https://wenzoo.cc.cd](https://wenzoo.cc.cd)
 
-## 版本信息
-
-当前版本：**1.0.0**
 
 ## 版权声明
 
